@@ -161,9 +161,9 @@ Become a Software Development Engineer specializing in Artificial Intelligence &
 
 # 📫 Connect With Me
 
-📧 Email: your-email@example.com
+📧 Email: devasahayaraj784@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://www.linkedin.com/in/deva-sahayaraj-220b62292/
 
 🌐 Portfolio: Coming Soon
 
@@ -171,8 +171,4 @@ Become a Software Development Engineer specializing in Artificial Intelligence &
 
 ⭐ *"Learning, Building, and Growing Every Day."*
 
-### 📫 Connect With Me:
-
-LinkedIn: https://www.linkedin.com/in/deva-sahayaraj-220b62292/
-Email: devasahayaraj784@gmail.com
 
