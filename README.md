@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Deva Sahayaraj</h1>
+<h1 align="center">Hi 👋, I'm DEVA SAHAYARAJ A</h1>
 
 <h3 align="center">
 Aspiring AI/ML Software Developer | AI & Data Science Graduate | Building Intelligent AI Solutions
