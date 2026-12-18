@@ -17,10 +17,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devasahayaraj-220b62292)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devasahayaraj)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devasahayaraj784@gmail.com)
 [![AWS Builder](https://img.shields.io/badge/AWS_Builder-@dsr24-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://builder.aws.com/community/@dsr24)
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=DevaSahayaraj&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 </div>
 
@@ -159,7 +159,7 @@ I'm open to **AI/ML Software Engineer** and **Computer Vision** opportunities. I
 
 <div align="center">
 
-📧 [devasahayaraj784@gmail.com](mailto:devasahayaraj784@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/devasahayaraj-220b62292) · 🌐 Portfolio: coming soon
+📧 [devasahayaraj784@gmail.com](mailto:devasahayaraj784@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/devasahayaraj) · 🌐 Portfolio: coming soon
 
 <br/>
 
