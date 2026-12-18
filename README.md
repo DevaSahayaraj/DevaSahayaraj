@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="banner.svg" />
+<img src="assets/banner.svg" alt="DEVA SAHAYARAJ - AI/ML Engineer, Computer Vision and GenAI" width="100%" />
  
 <br/>
  
