@@ -1,3 +1,11 @@
+<!-- ============================================================ 
+SETUP (delete this comment block when done) 
+1. Create a PUBLIC repo named exactly your GitHub username 
+(e.g. github.com/devasahayaraj/devasahayaraj) and add this file as README.md
+2. Find/replace YOUR_USERNAME with your real GitHub username 
+3. Fill every [BRACKET] with a real, defensible number or link. Delete any line you cannot fill truthfully. ============================================================ -->
+
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Deva%20Sahayaraj%20A&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Computer%20Vision%20%26%20GenAI&descSize=18&descAlignY=60" alt="header" />
