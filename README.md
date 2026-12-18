@@ -35,7 +35,8 @@ For a year I designed and deployed a **real-time cement bag counting system** at
 I'm now going deeper into **GenAI, LLM applications and AI agents**, while sharpening my software engineering fundamentals (DSA, system design, cloud).
 
 🎯 **Looking for:** Software Development Engineer (AI/ML) · AI/ML Engineer · Computer Vision Engineer
-📍 Based in Tamil Nadu, India · Open to relocate
+
+📍 Rajapalayam, Tamil Nadu, India · Open to relocate
 
 ---
 
@@ -45,8 +46,8 @@ I'm now going deeper into **GenAI, LLM applications and AI agents**, while sharp
 
 | Metric | Result |
 |---|---|
-| Counting accuracy | **[X]%** in live plant testing |
-| Inference speed | **[Y] FPS** on [edge device / GPU] |
+| Counting accuracy | **98%** in live plant testing |
+| Inference speed | **30 FPS** on [edge device / GPU] |
 | Latency | Reduced from **[A] ms → [B] ms** |
 | Training data | **[N]** images curated and labelled in Roboflow |
 | Impact | Replaced manual counting on **[N]** conveyor line(s) |
@@ -72,7 +73,7 @@ flowchart LR
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| 🧠 **MetaForge** | Agentic AutoML platform that **[one-line description of what the agents do]** | Python, LLMs, FastAPI | 🔨 In progress |
+| 🧠 **MetaForge** | Agentic AutoML platform that **Simple Dataset as input and get a high possible accyrate model that you like** | Python, LLMs, FastAPI | 🔨 In progress |
 | 🚗 **Vehicle Speed Detection** | Detects and tracks vehicles on live RTSP video and estimates speed from frame-to-frame displacement | YOLO, OpenCV | ✅ Done · [repo link] |
 | 🤖 **[RAG Assistant]** | Answers questions over technical documents with retrieval and citations | LLM, embeddings, vector DB, FastAPI, Docker | 🔜 Planned |
 | 📧 **Spam Detection** | Classifies messages as spam or not spam | Scikit-learn, NLP | ✅ Done · [repo link] |
