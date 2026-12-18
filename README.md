@@ -1,26 +1,14 @@
-<!-- ============================================================ 
-SETUP (delete this comment block when done) 
-1. Create a PUBLIC repo named exactly your GitHub username 
-(e.g. github.com/devasahayaraj/devasahayaraj) and add this file as README.md
-2. Find/replace YOUR_USERNAME with your real GitHub username 
-3. Fill every [BRACKET] with a real, defensible number or link. Delete any line you cannot fill truthfully. ============================================================ -->
-
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Deva%20Sahayaraj%20A&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Computer%20Vision%20%26%20GenAI&descSize=18&descAlignY=60" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI+that+runs+in+the+real+world;Computer+Vision+%7C+YOLOv8+%7C+PyTorch;Deployed+a+real-time+AI+system+in+a+cement+plant;Now+building+GenAI+%26+agentic+systems" alt="Typing SVG" />
-</a>
-
+ 
+<img src="assets/banner.svg" alt="Deva Sahayaraj A - AI/ML Engineer, Computer Vision and GenAI" width="100%" />
+ 
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devasahayaraj)
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devasahayaraj-220b62292)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devasahayaraj784@gmail.com)
 [![AWS Builder](https://img.shields.io/badge/AWS_Builder-@dsr24-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://builder.aws.com/community/@dsr24)
-![Profile Views](https://komarev.com/ghpvc/?username=DevaSahayaraj&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+ 
 </div>
 
 ---
