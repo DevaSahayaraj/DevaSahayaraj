@@ -82,36 +82,28 @@ flowchart LR
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+### 👨‍💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Languages**
+### 🤖 AI & Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0A66C2?style=flat-square) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-5C2D91?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-E4405F?style=flat-square&logo=opencv&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-1B998B?style=flat-square) ![Generative AI](https://img.shields.io/badge/Generative_AI-FF6F00?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-7B2CBF?style=flat-square) ![CNN](https://img.shields.io/badge/CNN-2E86AB?style=flat-square) ![RNN](https://img.shields.io/badge/RNN-2E86AB?style=flat-square) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6C757D?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-D62828?style=flat-square) ![AI Agents](https://img.shields.io/badge/AI_Agents-9D4EDD?style=flat-square) ![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-3A86FF?style=flat-square) ![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-588157?style=flat-square) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-F77F00?style=flat-square) ![Hyperparameter Tuning](https://img.shields.io/badge/Hyperparameter_Tuning-8338EC?style=flat-square)
 
-![Python](https://skillicons.dev/icons?i=py,java,mysql,sqlite)
+### 📚 Frameworks & Libraries
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat-square)
 
-**AI / ML**
+### 📊 Data Analytics & Visualization
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-![ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv)
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Backend & Data**
+### 🛠️ Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
-![Backend](https://skillicons.dev/icons?i=fastapi,flask,pandas,numpy,matplotlib,powerbi)
+### 🌱 Currently Learning
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white) ![System Design](https://img.shields.io/badge/System_Design-555555?style=flat-square) ![MLOps](https://img.shields.io/badge/MLOps-0F9D58?style=flat-square) ![Multi-Agent AI](https://img.shields.io/badge/Multi--Agent_AI-9D4EDD?style=flat-square)
 
-**Tools & Cloud**
-
-![Tools](https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode)
-
-</div>
-
-**Also:** Hugging Face Transformers · Roboflow · Jupyter · Google Colab · Seaborn
-
-<details>
-<summary><b>📚 Concepts I work with</b></summary>
-
-<br/>
-
-`Computer Vision` · `Object Detection & Tracking` · `Deep Learning` · `NLP` · `LLMs` · `RAG` · `Prompt Engineering` · `Transfer Learning` · `Feature Engineering` · `Model Evaluation` · `Hyperparameter Tuning`
-
-</details>
+> 💡 Skills under **Currently Learning** are in progress. The rest are ones I have used in projects.
 
 ---
 
