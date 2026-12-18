@@ -61,10 +61,10 @@ flowchart LR
 ```
 
 **Tech:** `Python` `YOLOv8` `PyTorch` `OpenCV` `Roboflow` `Centroid Tracking` `RTSP`
+
 **Highlights:** live stream stabilization · latency optimization · hardware integration · iterative validation with plant engineers
 
-📹 **[Demo video / GIF here]** · 💻 **[Public demo repo here]**
-*(The production code is confidential; the public repo uses sample footage.)*
+
 
 ---
 
